@@ -1,0 +1,6 @@
+{
+  "name": "PrecioCorrecto",
+  "description": "Calculadora estructurada para que emprendedores puedan estimar el precio de venta recomendado de sus productos sin olvidar costos, gastos, impuestos ni ganancias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
